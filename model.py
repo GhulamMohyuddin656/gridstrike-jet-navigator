@@ -36,7 +36,7 @@ def load_grid(path):
             grid[(x,y)]=part
             x+=1
         y-=1
-        return grid
+    return grid
     
 def inside(x,y): #Check if model is in grid
     return 1<=x<=SIZE and 1<=y<=SIZE
