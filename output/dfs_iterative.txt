@@ -1,0 +1,54 @@
+DFS iterative
+Goal reachable: True
+Traversal order (42 states):
+[(7, 1), (6, 1), (6, 2), (7, 2), (7, 3), (8, 3), (9, 3), (10, 3), (10, 4), (11, 4), (12, 4), (13, 4), (14, 4), (14, 5), (13, 5), (12, 5), (11, 5), (10, 5), (10, 6), (10, 7), (10, 8), (10, 9), (9, 9), (9, 10), (10, 10), (11, 10), (12, 10), (13, 10), (13, 11), (12, 11), (13, 11), (13, 12), (14, 12), (15, 12), (13, 13), (12, 13), (11, 13), (11, 14), (12, 14), (13, 14), (14, 14), (15, 14)]
+Path: [(7, 1), (6, 1), (6, 2), (7, 2), (7, 3), (8, 3), (9, 3), (10, 3), (10, 4), (11, 4), (12, 4), (13, 4), (14, 4), (14, 5), (13, 5), (12, 5), (11, 5), (10, 5), (10, 6), (10, 7), (10, 8), (10, 9), (9, 9), (9, 10), (10, 10), (11, 10), (12, 10), (13, 10), (13, 11), (12, 11), (13, 11), (13, 12), (14, 12), (13, 13), (12, 13), (11, 13), (11, 14), (12, 14), (13, 14), (14, 14), (15, 14)]
+Total cost: 68
+Remaining energy: 7
+Destroyed: [(9, 3), (13, 11), (12, 11)]
+Actions:
+  Move Left to (6,1)
+  Move Up to (6,2)
+  Move Right to (7,2)
+  Move Up to (7,3)
+  Move Right to (8,3)
+  Destroy blue obstacle at (9,3) (shooting Right): -2 energy, +5 cost
+  Move Right to (9,3)
+  Move Right to (10,3)
+  Move Up to (10,4)
+  Move Right to (11,4)
+  Move Right to (12,4)
+  Move Right to (13,4)
+  Move Right to (14,4)
+  Move Up to (14,5)
+  Move Left to (13,5)
+  Move Left to (12,5)
+  Move Left to (11,5)
+  Move Left to (10,5)
+  Move Up to (10,6)
+  Move Up to (10,7)
+  Move Up to (10,8)
+  Move Up to (10,9)
+  Move Left to (9,9)
+  Move Up to (9,10)
+  Move Right to (10,10)
+  Move Right to (11,10)
+  Move Right to (12,10)
+  Move Right to (13,10)
+  Destroy blue obstacle at (13,11) (shooting Up): -2 energy, +5 cost
+  Move Up to (13,11)
+  Bonus at (13,11): +3 energy
+  Destroy blue obstacle at (12,11) (shooting Left): -2 energy, +5 cost
+  Move Left to (12,11)
+  Penalty at (12,11): +5 cost
+  Move Right to (13,11)
+  Move Up to (13,12)
+  Move Right to (14,12)
+  Move Up-Left to (13,13)
+  Move Left to (12,13)
+  Move Left to (11,13)
+  Move Up to (11,14)
+  Move Right to (12,14)
+  Move Right to (13,14)
+  Move Right to (14,14)
+  Move Right to (15,14)
