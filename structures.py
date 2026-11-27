@@ -56,3 +56,23 @@ def merge(left,right):
     return result
 
 
+class UnionFind:
+    def __init__(self):
+        self.parent={}
+    
+    def find(self,x):
+        if x not in self.parent:
+            self.parent[x]=x
+        while self.parent[x]!=x:
+            self.parent[x]=self.parent[self.parent[x]]
+            x=self.parent[x]
+        return x
+    
+    def union(self,a,b):
+        ra=self.find(a) #representative of a
+        rb=self.find(b) #representative of b
+        if ra==rb:
+            return False
+        self.parent[ra]=rb
+        return True
+            
